@@ -1,31 +1,49 @@
-...
+<h1 align="center">Olá, eu sou Gabriel 👋</h1>
 
-<div>
+<h3 align="center">
+Desenvolvimento de Software | Tecnologia | Inovação
+</h3>
 
-  
-  <img  height="180em" src="https://github-readme-stats.vercel.app/api?username=Gabriel0612205&show_icons=true&theme=great-gatsby&include_all_commits=true&count_private=true"/>
-  <img align="right" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel0612205&layout=compact&langs_count=16&theme=great-gatsby"/>
-</div>
-<br>
+---
 
-<div  align="center"> 
-  <div style="display: inline_block"><br>
-    <img align="left" height="250" alt="coding-time" src="code.gif">
-    <h1 align="center">Tecnologias</h1>
-    <img align="center" height="30" width="40" alt="js-icon"  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" height="30" width="40" alt="react-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-    <img align="center" height="30" width="40" alt="html-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" height="30" width="40" alt="css-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" height="30" width="40" alt="c-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
-    <img align="center" height="30" width="40" alt="nodejs-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-    <img align="center" height="30" width="40" alt="nodejs-icon" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/cpp.svg">
-   </div>
-    
+## 👨‍💻 Sobre mim
 
-</div>
-  
-![Snake animation](https://github.com/LuigiGF/LuigiGF/blob/output/github-contribution-grid-snake.svg)
+- 💻 Apaixonado por tecnologia e programação.
+- 🚀 Desenvolvendo projetos pessoais.
+- 📚 Em constante aprendizado.
+- 🎮 Criador do projeto NEON SYNDICATE.
+- 🇧🇷 Brasil.
 
+---
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ff91a4&height=120&section=footer"/>
+## 🛠️ Tecnologias
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,react,html,css,c,nodejs,cpp" />
+</p>
+
+---
+
+## 🚀 Projetos em destaque
+
+### 🎮 NEON SYNDICATE
+
+Jogo desenvolvido para navegador, com sistemas
+de combate, inteligência artificial, veículos,
+personalização e mapas interativos.
+
+---
+
+## 📊 Atividade no GitHub
+
+<p align="center">
+  <a href="https://github.com/Gabriel0612205">
+    Confira meus projetos e contribuições
+  </a>
+</p>
+
+---
+
+<h3 align="center">
+Transformando ideias em código.
+</h3>
