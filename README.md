@@ -1,36 +1,16 @@
-<h1 align="center">Olá, eu sou Gabriel 👋</h1>
+<div align="center">
 
-<h3 align="center">
-Desenvolvimento de Software | Tecnologia | Inovação
-</h3>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+System+Online_;%3E+Hello%2C+I'm+Gabriel_;%3E+Developer+Mode%3A+ON_;%3E+Access+Granted_" />
 
----
+  <h3>「 TECHNOLOGIES 」</h3>
 
-## 👨‍💻 Sobre mim
+  <img src="https://skillicons.dev/icons?i=js,react,html,css,c,nodejs,cpp&theme=dark" />
 
-- 💻 Apaixonado por tecnologia e programação.
-- 🚀 Desenvolvendo projetos pessoais.
-- 📚 Em constante aprendizado.
-- 🎮 Criador do projeto NEON SYNDICATE.
-- 🇧🇷 Brasil.
+  <br><br>
 
----
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=00FF41&height=3&section=footer" width="100%" />
 
-## 🛠️ Tecnologias
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,html,css,c,nodejs,cpp" />
-</p>
-
----
-
-## 🚀 Projetos em destaque
-
-### 🎮 NEON SYNDICATE
-
-Jogo desenvolvido para navegador, com sistemas
-de combate, inteligência artificial, veículos,
-personalização e mapas interativos.
+</div>
 
 ---
 
